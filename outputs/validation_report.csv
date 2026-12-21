@@ -1,0 +1,31 @@
+Check,Status,Details
+Input file: matches.csv,PASS,Available
+Input file: ball_by_ball.csv,PASS,Available
+Input file: teams.csv,PASS,Available
+Input file: playing_eleven.csv,PASS,Available
+File exists: pressure_deliveries.csv,PASS,194014 rows
+File exists: batter_metrics.csv,PASS,824 rows
+File exists: bowler_metrics.csv,PASS,596 rows
+File exists: batter_rankings.csv,PASS,397 rows
+File exists: bowler_rankings.csv,PASS,334 rows
+File exists: top10_batters.csv,PASS,10 rows
+File exists: top10_bowlers.csv,PASS,10 rows
+Pressure dataset row count,PASS,Actual rows: 194014
+Pressure flag binary,PASS,Only 0 and 1 expected
+Pressure delivery count,PASS,Actual: 79521
+Legal ball flag binary,PASS,Only 0 and 1 expected
+Legal delivery count,PASS,Actual: 185975
+Second innings records,PASS,Rows: 91934
+Second innings target availability,PASS,Missing targets: 0
+Second innings RRR availability,PASS,Missing RRR: 0
+Batter metrics not empty,PASS,Rows: 824
+Batter eligibility,PASS,Eligible batters: 397
+Batters without pressure deliveries,WARN,65 players have zero pressure balls
+Batter pressure strike rate available,PASS,Missing values: 0
+Bowler metrics not empty,PASS,Rows: 596
+Bowler pressure economy available,PASS,Missing values: 0
+Normal economy zero values,WARN,23 bowlers have zero normal economy
+Batter Top 10 row count,PASS,Actual rows: 10
+Batter Top 10 unique players,PASS,Duplicates: 0
+Bowler Top 10 row count,PASS,Actual rows: 10
+Bowler Top 10 unique players,PASS,Duplicates: 0
